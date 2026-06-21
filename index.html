@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Mission complémentaire</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ÉCRAN 1 -->
+<div id="screen1" class="modal">
+
+  <div class="card">
+
+    <h2>📅 Mission complémentaire</h2>
+
+    <p>
+      Les développeurs ont détecté qu'un nouveau chapitre pourrait être débloqué.
+    </p>
+
+    <p>
+      Souhaites-tu organiser un rendez-vous maintenant ?
+    </p>
+
+    <div class="buttons">
+      <button id="yesBtn">Oui</button>
+      <button id="noBtn">Non</button>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- ÉCRAN 2 -->
+<div id="screen2" class="modal hidden">
+
+  <div class="card">
+
+    <h2>🎉 Mission acceptée</h2>
+
+    <p>
+      📅 Sélectionne trois dates auxquelles tu es réellement disponible.
+    </p>
+
+    <p>
+      ⚠️ Les développeurs rappellent que les dates situées après la retraite de Juliette ne seront pas prises en compte.
+    </p>
+
+    <br>
+
+    <input id="date1" type="date" min="2026-06-21" max="2026-07-21">
+
+    <br><br>
+
+    <input id="date2" type="date" min="2026-06-21" max="2026-07-21">
+
+    <br><br>
+
+    <input id="date3" type="date" min="2026-06-21" max="2026-07-21">
+
+    <br><br>
+
+    <button id="sendBtn">
+      Envoyer les propositions 📬
+    </button>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
